@@ -1,6 +1,6 @@
 # Web_Development
 It contains what I have learnt in my web development journey.
 <br>
-Hello, I am Shreycls
+Hello, I am Shreya Suman
 
-I am learning webd.
+I am learning Web Development.
